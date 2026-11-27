@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price Board — Real Black Friday Deals, Checked Nov 27, 2026</title>
+<meta name="description" content="35 Black Friday and Cyber Monday deals checked on Nov 27, 2026. Every price read at the store or in a deals source that names the store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY &middot; NOV 27, 2026 &middot; PRICES CHECKED TODAY</p>
+    <h1>The Price Board</h1>
+    <p class="sub">Real Black Friday deals, checked by hand — with the evidence for whether each one is actually a bargain. No inflated list prices taken at face value.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+<main class="wrap" id="app">
+  <section class="controls" aria-label="Search and filter deals">
+    <input id="q" type="search" placeholder="Search a product, brand or store&hellip;" autocomplete="off" aria-label="Search deals">
+    <div class="chips" id="catChips" role="group" aria-label="Filter by category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="storeSel" aria-label="Filter by store"></select>
+      </label>
+      <label>Min. discount
+        <select id="discSel" aria-label="Filter by minimum discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sortSel" aria-label="Sort deals">
+          <option value="best">Best verdict first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest dollar saving</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </label>
+    </div>
+  </section>
+  <p class="resultline" id="resultLine" aria-live="polite"></p>
+  <section id="hero" aria-label="New lowest prices"></section>
+  <section id="leaders" aria-label="Biggest dollar savings"></section>
+  <section id="grid" aria-label="All deals"></section>
+  <section id="detail" hidden aria-label="Deal detail"></section>
+  <section class="method" id="method">
+    <h2>How every price was checked</h2>
+    <p>Each deal on this board was checked on <strong>November 27, 2026</strong>. The sale price was read at the named store or in a deals source that names the store — 9to5Mac, MacRumors, The Verge, PopSci, Koupon, Hunt4Freebies, Slickdeals, DealForecast, or the store's own product page and Black Friday announcement. The store link on each card opens that store, so you can confirm the price yourself before you buy. Black Friday prices move by the hour; the check date on each card is when the price was read, not a promise it is still live.</p>
+    <h3>What the verdict badges mean</h3>
+    <ul class="legend">
+      <li><span class="badge new-low">NEW LOW</span> Lowest price ever seen, backed by price history or by several deal trackers calling it the all-time low.</li>
+      <li><span class="badge strong">STRONG PRICE</span> A real, deep discount confirmed by more than one source — but no complete price history proving it is the lowest ever.</li>
+      <li><span class="badge routine">ROUTINE DEAL</span> A genuine cut at an ordinary depth, or a list price with some padding. Worth buying, not worth rushing for.</li>
+    </ul>
+    <h3>Deals we left out on purpose</h3>
+    <p>Price trackers found that about one in eight products had its price raised between September and late October before being "discounted" for Black Friday, and that 73% of Black Friday deals are not below the product's 90-day typical price. We left out anything we could not re-confirm on November 27 — including an iPhone 17 Pro Max listing whose $1,029.99 price only showed up on renewed stock, and three vacuum listings whose sources disagreed on the price. A board with 35 true deals beats a board of 40 with three invented ones.</p>
+    <p class="fineprint">Price Board is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart, Target, Kohl's, Macy's, Costco, LEGO, Nike, adidas, or any store named here. Prices in US dollars, before tax and shipping. Deal codes are shown where the store advertises them; check the code's expiry at checkout.</p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Price Board &middot; Black Friday 2026 &middot; 35 deals checked Nov 27, 2026 &middot; <a href="#method">How prices were checked</a></p>
+  </div>
+</footer>
+</body>
+</html>
