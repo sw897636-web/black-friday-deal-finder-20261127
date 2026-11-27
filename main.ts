@@ -1,8 +1,9 @@
 // Price Board — black-friday-deal-finder-01 (Black Friday, Nov 27 2026).
-// 35 deals, every one re-checked by the builder on 2026-11-27 in its own
+// 32 deals, every one re-checked by the builder on 2026-11-27 in its own
 // session: 5 brief listings were dropped (an iPhone price that only showed
 // on renewed stock, a floating Macy's sofa price, and three vacuum prices
-// whose sources disagreed). No price or store link here is invented.
+// whose sources disagreed), and 3 more in revision for being sold out when
+// re-checked. No price or store link here is invented.
 // Hands the static site in: copies app/ and screenshots/ beside this file
 // to /output and writes /output/dossier.json with the vendored make.fun
 // library (vendor/makefun-frontend.ts, unchanged). Node 22, stdlib only.
